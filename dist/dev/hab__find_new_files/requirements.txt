@@ -1,0 +1,6 @@
+functions-framework==3.10.0
+google-cloud-secret-manager==2.25.0
+pystac_client==0.9.0
+gcsfs==2025.12.0
+pandas==2.3.3
+fsspec==2025.12.0

@@ -1,0 +1,6 @@
+project_id: gcptest-486702
+region: australia-southeast1
+bucket_prefix: bc-cloud-function-builds
+environments:
+- dev
+- prod
